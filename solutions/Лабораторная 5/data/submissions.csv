@@ -1,0 +1,3 @@
+student_id,laboratory_id,score,comment,status
+s001,lab_01,87.5,Первая попытка,accepted
+s002,lab_01,90,На проверке,submitted

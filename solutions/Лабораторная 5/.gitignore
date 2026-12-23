@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+course.log
+data/course.json
+exports/
